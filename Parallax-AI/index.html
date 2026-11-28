@@ -6600,7 +6600,7 @@
           <div class="form-group">
             <label for="api-key">API Key <span class="required-star">*</span></label>
             <div class="input-with-toggle">
-              <input type="password" id="api-key" value="AQ.Ab8RN6IounB5T9WSs0Whgc4VQMpxdV0RTOoi7W1I29cNv8bBKA" placeholder="Enter API key" autocomplete="off" required>
+              <input type="password" id="api-key" value="" placeholder="Enter API key" autocomplete="off" required>
               <button type="button" id="btn-toggle-key" class="btn-toggle-eye" aria-label="Toggle API key visibility">
                 <svg id="eye-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
@@ -9002,7 +9002,7 @@
       }
 
       async function resolveLatestAccessibleModels(options = {}) {
-        const geminiKey = (el.apiKey && el.apiKey.value.trim()) || 'AQ.Ab8RN6IounB5T9WSs0Whgc4VQMpxdV0RTOoi7W1I29cNv8bBKA';
+        const geminiKey = (el.apiKey && el.apiKey.value.trim()) || '';
         const openaiKey = (el.openaiApiKey && el.openaiApiKey.value.trim()) || '';
         const currentProv = el.apiProvider ? el.apiProvider.value : 'gemini';
 
@@ -10073,7 +10073,7 @@ Return STRICT JSON ONLY matching this exact structure:
       class DualConsensusAdapter extends BaseAdapter {
         async testConnection({ apiKey, model, baseUrl }) {
           const geminiAdapter = new GeminiAdapter();
-          const geminiKey = (apiKey && apiKey.trim()) || 'AQ.Ab8RN6IounB5T9WSs0Whgc4VQMpxdV0RTOoi7W1I29cNv8bBKA';
+          const geminiKey = (apiKey && apiKey.trim()) || '';
           const topGemini = (state.accessibleModels.gemini && state.accessibleModels.gemini[0]) || 'gemini-2.5-flash';
           
           await geminiAdapter.testConnection({
@@ -10105,7 +10105,7 @@ Return STRICT JSON ONLY matching this exact structure:
           const geminiAdapter = new GeminiAdapter();
           const openaiAdapter = new OpenAIAdapter();
 
-          const geminiKey = (apiKey && apiKey.trim()) || (el.apiKey && el.apiKey.value.trim()) || 'AQ.Ab8RN6IounB5T9WSs0Whgc4VQMpxdV0RTOoi7W1I29cNv8bBKA';
+          const geminiKey = (apiKey && apiKey.trim()) || (el.apiKey && el.apiKey.value.trim()) || '';
           const openaiKey = (el.openaiApiKey && el.openaiApiKey.value.trim()) || '';
           const topGemini = (state.accessibleModels.gemini && state.accessibleModels.gemini[0]) || 'gemini-2.5-flash';
           const topOpenai = (state.accessibleModels.openai && state.accessibleModels.openai[0]) || 'gpt-4o';
@@ -10174,7 +10174,7 @@ Return STRICT JSON ONLY matching this exact structure:
 
         async deducePillars(params) {
           const geminiAdapter = new GeminiAdapter();
-          const geminiKey = params.apiKey || 'AQ.Ab8RN6IounB5T9WSs0Whgc4VQMpxdV0RTOoi7W1I29cNv8bBKA';
+          const geminiKey = params.apiKey || '';
           return geminiAdapter.deducePillars({
             ...params,
             apiKey: geminiKey,
@@ -10274,7 +10274,7 @@ Return STRICT JSON ONLY matching this exact structure:
         const tagline = el.brandTagline ? el.brandTagline.value.trim() : '';
         const audience = el.contextAudience ? el.contextAudience.value.trim() : '';
         const provider = el.apiProvider ? el.apiProvider.value : 'gemini';
-        const apiKey = (el.apiKey && el.apiKey.value.trim()) || 'AQ.Ab8RN6IounB5T9WSs0Whgc4VQMpxdV0RTOoi7W1I29cNv8bBKA';
+        const apiKey = (el.apiKey && el.apiKey.value.trim()) || '';
         const model = (el.apiModel && el.apiModel.value.trim()) || '';
         const baseUrl = (el.apiBaseUrl && el.apiBaseUrl.value.trim()) || '';
 
