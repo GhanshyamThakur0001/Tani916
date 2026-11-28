@@ -1,0 +1,27 @@
+{
+  "name": "brandgap-ai",
+  "version": "2.4.0",
+  "description": "Agentic AI Brand Perception Position Gap Map for Maritime Brands",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test_api.js"
+  },
+  "keywords": [
+    "maritime",
+    "brand-perception",
+    "gemini",
+    "rstp",
+    "radar-gap"
+  ],
+  "author": "BrandGap AI Team",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@google/genai": "^2.32.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0"
+  }
+}
