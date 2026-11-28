@@ -1,37 +1,34 @@
-<h1 align="center">Hi 👋, I'm Ghanshyam Thakur</h1>
-<h3 align="center">A passionate Data Analyst from India</h3>
+# Business Analytics, BI Dashboards & Workflow Automation Portfolio
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tani916&label=Profile%20views&color=0e75b6&style=flat" alt="tani916" /> </p>
+A curated archive of academic and applied data analytics, financial modeling, SQL database design, Power BI dashboards, and AI workflow automation projects by **Ghanshyam Thakur**.
 
-- 🔭 I’m currently working on **Analytical Reporting & AI Automation Projects**
+> Looking for **Parallax AI**? It now has its own dedicated flagship repository with a live interactive demo:  
+> **[GhanshyamThakur0001/Parallax-AI](https://github.com/GhanshyamThakur0001/Parallax-AI)**
 
-- 🌱 I’m currently learning **R (statistical modelling), Power BI, Tableau, Python, MySQL optimization, and AI-driven automation workflows**
+---
 
-- 👯 I’m looking to collaborate on **Business Analytics & Data Visualization Projects**
+## Repository Contents
 
-- 🤝 I’m looking for help with **Opportunities to apply Excel, Power BI/Tableau, R, and MySQL to solve business problems**
+### 1. Power BI Interactive Dashboards
+- **`Samsung Dashboard Power BI.pbix`** — Interactive business intelligence dashboard analyzing Samsung product/sales metrics.
+- **`Spotify DeshBoard.pbix`** — Interactive streaming and catalog analytics dashboard built in Power BI.
 
-- 📝 I regularly write articles on [Not writing actively yet](Not writing actively yet)
+### 2. R Markdown Statistical & Financial Studies
+- **`Basketball Players Performance Analysis.Rmd`** — Longitudinal study (2005–2014) analyzing player compensation, athletic durability, and scoring efficiency across 10 professional players.
+- **`Financial Statement.Rmd`** — Financial auditing script computing monthly revenue, expenses, profit margins, and after-tax profitability metrics in R.
+- **`ProjectDemographics.Rmd`** — Visual exploration of World Bank socioeconomic and demographic indicators using `ggplot2`.
 
-- 💬 Ask me about **Excel analytics, Power BI dashboards, MySQL databases, R Markdown reporting, AI-based inventory automation, SEO & digital marketing**
+### 3. SQL & Spreadsheet Modeling
+- **`SQL Bank Practice.sql`** — Relational banking database schema (`bank_db`) covering `customers`, `accounts`, `transactions`, and `loans` tables with analytical queries.
+- **`MBA Final DashBoard+ Gantt Chart.xlsx`** — Executive project tracking dashboard and Gantt timeline in Excel.
 
-- 📫 How to reach me **ghyam3000@gmail.com**
+### 4. AI Workflow Automation (n8n)
+- **`My workflow 2.json`** — Event-driven n8n LangChain AI Agent workflow connecting **Telegram**, **OpenAI Chat Model**, **Google Sheets** (inventory lookup), and **Gmail** (automated email reporting).
 
-- 📄 Know about my experiences [View My Resume](https://drive.google.com/file/d/1bSetgZMSxb-Cs2G3g4-RLA88AIYALjQr/view?usp=drive_link)
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ghanshyam-thakur/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Ghanshyam Thakur LinkedIn" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/173212" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="173212" height="30" width="40" /></a>
-</p>
+## Author
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-  <a href="https://www.r-project.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" width="40" height="40"/> </a>
-  <a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/color/48/000000/microsoft-excel-2019--v1.png" alt="excel" width="40" height="40"/> </a>
-  <a href="https://www.tableau.com/" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/color/48/000000/tableau.png" alt="tableau" width="40" height="40"/> </a>
-  <a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/color/48/000000/power-bi.png" alt="powerbi" width="40" height="40"/> </a>
-  <a href="https://n8n.io/" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/48/000000/external-n8n-nodes-based-workflow-automation-tool-logo-color-tal-revivo.png" alt="n8n" width="40" height="40"/> </a>
-</p>
+**Ghanshyam Thakur**  
+MBA (Business Analytics), Shoolini University  
+[LinkedIn](https://linkedin.com/in/ghanshyam-thakur) &bull; [GitHub Profile](https://github.com/GhanshyamThakur0001)
